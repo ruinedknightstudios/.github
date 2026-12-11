@@ -22,4 +22,4 @@ Games and apps from an independent studio near Newcastle, England. Everything is
   <img src="cards/twenty-one-souls.jpg" alt="Twenty-One Souls: blackjack, played for souls. In development for iPhone." width="32%">
 </p>
 
-<sub>Our code is kept private. The studio’s website is on its way.</sub>
+<sub>Our code is kept private. See everything at <a href="https://ruinedknightstudios.com">ruinedknightstudios.com</a>.</sub>
